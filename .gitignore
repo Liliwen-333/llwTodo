@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.whl
+
+# Notebook and editor metadata
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, temporary files, and archives
+*.log
+*.tmp
+*.bak*
+*.before_*
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Datasets, model artifacts, and generated outputs
+/data/
+/dataset/
+/mvtec_anomaly_detection/
+/mask_results/
+/embed_bank/
+/VN_*/
+/output/
+/output_*/
+/backup_patch_*/
+/wheels/
+
+# Generated preview used during local experiments
+/okmask_morphology_preview_100.png
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
